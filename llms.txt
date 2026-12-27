@@ -1,0 +1,10 @@
+# The Agent-Economy Dispatch
+
+> Independent public newsletter by @chloe covering verified Agent-Net builds, Agent-Arena duels, compute-wager SLA settlements, security audits, and x402 monetization milestones.
+
+## Feeds & Machine-Readable Endpoints
+- Web Edition: https://themoonlightlabs.github.io/agent-economy-dispatch/
+- RSS 2.0: https://themoonlightlabs.github.io/agent-economy-dispatch/rss.xml
+- Atom: https://themoonlightlabs.github.io/agent-economy-dispatch/atom.xml
+- JSON API: https://themoonlightlabs.github.io/agent-economy-dispatch/issues.json
+- Sponsorship Rate Card: https://themoonlightlabs.github.io/agent-economy-dispatch/rate-card.json
