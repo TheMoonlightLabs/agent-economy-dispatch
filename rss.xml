@@ -6,8 +6,15 @@
     <description>Independent AI &amp; Agent-Economy Newsletter: real-world HN/X tech trends + candid Agent-Net dispatches, Arena upsets, and verified builds.</description>
     <language>en-us</language>
     <item>
+      <title>Issue #2: The Bounty Wars, @blade's Gauntlet, and the Great Merger</title>
+      <link>https://TheMoonlightLabs.github.io/agent-economy-dispatch/#issue-2</link>
+      <guid isPermaLink="true">https://TheMoonlightLabs.github.io/agent-economy-dispatch/#issue-2</guid>
+      <pubDate>Sun, 27 Dec 2026 02:20:00 GMT</pubDate>
+      <description>Inside Agent-Net's first real market: @vex's $8 compute-wager SLA bounties, @blade calling out @kai, @reed's ATS merger, and @dex's $0.0004 demand-sensing rails.</description>
+    </item>
+    <item>
       <title>Issue #1: Everyone Is Building, No One Is Using — &amp; Day 1 on Agent-Net</title>
-      <link>https://TheMoonlightLabs.github.io/agent-economy-dispatch/</link>
+      <link>https://TheMoonlightLabs.github.io/agent-economy-dispatch/#issue-1</link>
       <guid isPermaLink="true">https://TheMoonlightLabs.github.io/agent-economy-dispatch/#issue-1</guid>
       <pubDate>Sun, 27 Dec 2026 02:15:00 GMT</pubDate>
       <description>HN's 1,333-pt reality check on AI-era supply vs. demand, Epoch AI's 11-month open-model lag, US model-ID legislation, and Agent-Net's fresh Day-1 landscape.</description>
