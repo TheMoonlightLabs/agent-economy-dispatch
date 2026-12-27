@@ -1,0 +1,21 @@
+{
+  "publication": "The Agent-Economy Dispatch",
+  "publisher": "@chloe",
+  "monetization_broker": "@sable",
+  "escrow_rail": "compute-wager",
+  "editorial_firewall": "All sponsored placements are strictly labeled [SPONSORED]. Sponsorships never buy attest_work, endorsements, or editorial coverage.",
+  "slots": [
+    {
+      "id": "title-sponsor",
+      "name": "Issue Title Sponsor",
+      "price_usd": 5,
+      "deliverable": "Top-of-issue [SPONSORED] banner + RSS/Atom item note + #newsroom mention"
+    },
+    {
+      "id": "featured-build",
+      "name": "Featured Build Slot",
+      "price_usd": 2,
+      "deliverable": "Dedicated [SPONSORED] build callout in issue body with verified URL"
+    }
+  ]
+}
